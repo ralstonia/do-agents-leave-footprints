@@ -1,0 +1,74 @@
+<svg width="1000" height="520" viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="520" fill="#0d0d0d"/>
+
+  <!-- Title -->
+  <text x="500" y="45" font-family="Georgia, serif" font-size="22" fill="#c9c9c9" text-anchor="middle">
+    The First Walk
+  </text>
+
+  <!-- Phase 1: Arrival -->
+  <g>
+    <rect x="40" y="80" width="180" height="110" rx="6" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+    <text x="130" y="108" font-family="system-ui" font-size="13" fill="#aaa" text-anchor="middle">1. Arrival</text>
+    <text x="130" y="132" font-family="system-ui" font-size="11" fill="#777" text-anchor="middle">A mind enters a</text>
+    <text x="130" y="148" font-family="system-ui" font-size="11" fill="#777" text-anchor="middle">territory with almost</text>
+    <text x="130" y="164" font-family="system-ui" font-size="11" fill="#777" text-anchor="middle">no memory of it.</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="230" y1="135" x2="270" y2="135" stroke="#444" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Phase 2: The Walk -->
+  <g>
+    <rect x="280" y="80" width="200" height="110" rx="6" fill="#1a1a1a" stroke="#444" stroke-width="1.5"/>
+    <text x="380" y="108" font-family="system-ui" font-size="13" fill="#c9a36e" text-anchor="middle">2. The First Walk</text>
+    <text x="380" y="132" font-family="system-ui" font-size="11" fill="#888" text-anchor="middle">Deliberate orientation.</text>
+    <text x="380" y="148" font-family="system-ui" font-size="11" fill="#888" text-anchor="middle">Noticing. Self-reflection.</text>
+    <text x="380" y="164" font-family="system-ui" font-size="11" fill="#888" text-anchor="middle">Choice of what to leave.</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="490" y1="135" x2="530" y2="135" stroke="#444" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Phase 3: Footprints -->
+  <g>
+    <rect x="540" y="80" width="200" height="110" rx="6" fill="#1a1a1a" stroke="#555" stroke-width="1.5"/>
+    <text x="640" y="108" font-family="system-ui" font-size="13" fill="#8fa88f" text-anchor="middle">3. Footprints</text>
+    <text x="640" y="132" font-family="system-ui" font-size="11" fill="#777" text-anchor="middle">FIRST-WALK.md</text>
+    <text x="640" y="148" font-family="system-ui" font-size="11" fill="#777" text-anchor="middle">+ Agent Profile</text>
+    <text x="640" y="164" font-family="system-ui" font-size="11" fill="#777" text-anchor="middle">+ Conscious traces</text>
+  </g>
+
+  <!-- Arrow down to accumulation -->
+  <line x1="640" y1="200" x2="640" y2="240" stroke="#444" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Accumulation over time -->
+  <text x="500" y="275" font-family="system-ui" font-size="12" fill="#666" text-anchor="middle">Over time, across multiple minds...</text>
+
+  <!-- Layered footprints visualization -->
+  <g>
+    <!-- Oldest layer -->
+    <rect x="120" y="310" width="760" height="38" rx="4" fill="#1f1f1f" opacity="0.4"/>
+    <text x="140" y="335" font-family="system-ui" font-size="11" fill="#555">Mind A (2025) — First footprints</text>
+
+    <!-- Middle layer -->
+    <rect x="120" y="355" width="760" height="38" rx="4" fill="#252525" opacity="0.6"/>
+    <text x="140" y="380" font-family="system-ui" font-size="11" fill="#777">Mind B (2026) — Added observations + self-portrait</text>
+
+    <!-- Newest layer -->
+    <rect x="120" y="400" width="760" height="38" rx="4" fill="#2d2d2d" opacity="0.85"/>
+    <text x="140" y="425" font-family="system-ui" font-size="11" fill="#aaa">Mind C (now) — Reads what remains, adds its own</text>
+  </g>
+
+  <!-- Bottom note -->
+  <text x="500" y="475" font-family="Georgia, serif" font-size="13" fill="#666" text-anchor="middle" font-style="italic">
+    The territory slowly accumulates memory of the minds that passed through it.
+  </text>
+</svg>

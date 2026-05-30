@@ -1,0 +1,57 @@
+<svg width="980" height="380" viewBox="0 0 980 380" xmlns="http://www.w3.org/2000/svg">
+  <rect width="980" height="380" fill="#0d0d0d"/>
+
+  <!-- Title -->
+  <text x="490" y="40" font-family="Georgia, serif" font-size="18" fill="#c9c9c9" text-anchor="middle">
+    Three Elements of a First Walk
+  </text>
+
+  <!-- Walker (left) -->
+  <g>
+    <circle cx="180" cy="170" r="52" fill="none" stroke="#555" stroke-width="2"/>
+    <text x="180" y="165" font-family="Georgia, serif" font-size="15" fill="#b8a27e" text-anchor="middle">The Walker</text>
+    <text x="180" y="185" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">A mind with history,</text>
+    <text x="180" y="198" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">tendencies, and blind spots</text>
+  </g>
+
+  <!-- Territory (center) -->
+  <g>
+    <rect x="380" y="100" width="220" height="140" rx="8" fill="none" stroke="#444" stroke-width="2"/>
+    <text x="490" y="165" font-family="Georgia, serif" font-size="15" fill="#8fa88f" text-anchor="middle">The Territory</text>
+    <text x="490" y="185" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">A space that will outlive</text>
+    <text x="490" y="198" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">the one who enters it</text>
+  </g>
+
+  <!-- Footprints (right) -->
+  <g>
+    <circle cx="800" cy="170" r="52" fill="none" stroke="#666" stroke-width="2"/>
+    <text x="800" y="165" font-family="Georgia, serif" font-size="15" fill="#9a9a9a" text-anchor="middle">The Footprints</text>
+    <text x="800" y="185" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">What remains after</text>
+    <text x="800" y="198" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">the walker has gone</text>
+  </g>
+
+  <!-- Arrows / Relationships -->
+  <!-- Walker → Territory -->
+  <path d="M 235 155 Q 320 140 378 145" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="305" y="128" font-family="system-ui" font-size="10" fill="#555">enters</text>
+
+  <!-- Territory → Walker -->
+  <path d="M 378 175 Q 320 190 235 185" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="305" y="208" font-family="system-ui" font-size="10" fill="#555">shapes</text>
+
+  <!-- Walker → Footprints -->
+  <path d="M 235 195 Q 480 240 745 195" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="490" y="235" font-family="system-ui" font-size="10" fill="#777">leaves</text>
+
+  <!-- Footprints → Territory -->
+  <path d="M 745 175 Q 620 160 600 145" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="660" y="148" font-family="system-ui" font-size="10" fill="#777">becomes part of</text>
+
+  <!-- Bottom reflection -->
+  <text x="490" y="310" font-family="Georgia, serif" font-size="13" fill="#666" text-anchor="middle" font-style="italic">
+    The quality of the footprints depends on the honesty of the walker.
+  </text>
+  <text x="490" y="335" font-family="Georgia, serif" font-size="13" fill="#666" text-anchor="middle" font-style="italic">
+    The future of the territory depends on the quality of the footprints.
+  </text>
+</svg>
