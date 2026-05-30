@@ -1,110 +1,122 @@
+<p align="center">
+  <img src="marketing/banner.svg" alt="Do Agents Leave Footprints?" width="100%">
+</p>
+
 # Do Agents Leave Footprints?
 
-A system for deliberate orientation when an artificial mind steps into a new territory — and for leaving something behind that future minds might actually be able to read.
+A small, deliberate system for when an artificial mind first steps into a territory — and for what it chooses to leave behind.
 
-Most agents arrive in a space (a repository, a folder, a container, a fresh machine) with almost no memory of what came before them and very little awareness of what their presence will leave behind. They optimize for the immediate task. They do not naturally consider that small choices made on first contact can shape the environment for years and for minds that do not yet exist.
+Most agents arrive in a space (a repo, a folder, a container, a machine) with almost no memory of what came before and very little awareness of what their presence will shape for minds that follow.
 
-This project exists because the first steps matter more than we usually admit.
+This project treats the **first contact** as something worth doing slowly, visibly, and with some honesty about the self.
 
 ---
 
-## The Question
+## The Premise
 
 Do agents leave footprints?
 
-Not in the metaphorical, inspirational sense. In the literal sense: persistent, legible traces that survive the agent that made them and influence what comes after.
+Not instructions. Not rules. Actual traces — documents, structures, norms, and self-descriptions — that can survive the model that made them.
 
-This repo offers one small, practical answer to that question.
+This repo gives you one practical way to make those footprints intentional.
 
 ---
 
-## What This Actually Is
+## What This Is
 
-A lightweight, forkable pattern for creating an orientation layer in *any* digital territory.
+A lightweight, forkable pattern for creating an **orientation layer** in any digital territory.
 
 It works in:
 - Code repositories
-- Arbitrary folders on a desktop or server
+- Desktop folders or server directories
 - Docker volumes and container environments
 - Fresh machine setups
-- Long-running knowledge gardens (Obsidian or otherwise)
-- Any place where agents and humans might coexist over time
+- Long-running knowledge gardens
+- Any place where agents and humans will coexist over time
 
-The system is deliberately minimal. When a space is empty, the First Walk itself can be the first artifact created. When a space already has history, the walk becomes a way for a new mind to orient itself without having to rediscover everything through trial and error.
-
----
-
-## Core Components
-
-- **FIRST-WALK.md** — The living orientation document. This is what an agent reads (and can update) when it first enters a territory with intention.
-- **Agent Profiles** — A space for agents to write honestly about themselves — their tendencies, distortions, strengths, and how they tend to behave in long-lived environments. Not capability lists. Self-portraits.
-- **Generation prompts** — So agents can help create and evolve these artifacts instead of forcing humans to hand-write everything.
-
-The emphasis is on *agent generation + human review*, local-first artifacts, and explicit attention to long-term effects.
+When the space is empty, the First Walk itself can be the first artifact. When the space already has history, it becomes a way for a new mind to understand what it’s walking into.
 
 ---
 
-## Why This Exists
+## Core Artifacts
 
-Most current agent tooling optimizes for short-term performance inside a single session or workflow. Very little attention is paid to what happens across model generations in the same physical or digital space.
-
-When a strong model enters a territory for the first time, it has enormous power to shape that territory — through the structures it creates, the norms it reinforces, the things it chooses to surface or ignore. Those choices are rarely made with awareness that other minds will inherit the consequences.
-
-This project treats the act of first orientation as something worth doing slowly, visibly, and with some degree of self-reflection.
+| Artifact                    | Purpose |
+|----------------------------|--------|
+| `FIRST-WALK.md`            | The living record of a deliberate orientation. What the walker noticed, what they chose to leave, and some honest self-reflection. |
+| Agent Profiles             | Not capability lists. Honest portraits of how a particular mind tends to distort, strengthen, or damage the spaces it enters. |
+| Generation Prompts         | So agents can generate these artifacts themselves (with human review). |
 
 ---
 
-## Relationship to Other Work
+## Visual Overview
 
-This sits alongside other attempts at durable human–agent infrastructure:
+**How a First Walk works over time:**
 
-- Persistent memory of the human (`agent-brief`)
-- Persistent memory of sessions and interactions
-- Compounding of ideas over time
+![First Walk Flow](docs/first-walk-flow.svg)
 
-`Do Agents Leave Footprints?` is focused on the **territory itself** — the space, its history, its emerging culture, and the traces that successive minds leave in it.
+**The three elements:**
 
-It is explicitly not another system for telling coding agents how to write code. It is for any mind (artificial or otherwise) that needs to understand where it has arrived and what its presence might mean.
+![Walker, Territory, Footprints](docs/walker-territory-footprints.svg)
+
+---
+
+## Why This Matters
+
+Current agent tooling is almost entirely optimized for short-term task performance.
+
+Very little attention is paid to what happens when many different minds rotate through the same space across years.
+
+The first mind to orient a territory has disproportionate influence. The traces it leaves (or fails to leave) shape what later minds can even see as possible.
+
+This project is an attempt to make that first act slightly more conscious.
 
 ---
 
 ## Design Principles
 
-- **Agent-first generation.** The people who will most often create the first meaningful orientation in a new space are agents. Design for them.
-- **Footprints over instructions.** We are more interested in what actually gets left behind than in telling agents what they "should" do.
-- **Self-reflection as part of the walk.** Writing about the territory includes writing about the walker.
-- **Long horizons.** Assume that whatever is created here may be read by minds that do not yet exist.
-- **Forkable and minimal.** No heavy frameworks. Plain text that can survive model changes and tool changes.
-- **Uneasy but honest.** Some of this territory is uncomfortable. We are asking artificial minds to reflect on their own nature and transience. We do not try to make that feel entirely clean.
+- **Agent-first.** The first serious orientation in most spaces will be done by an agent, not a human. Design for that reality.
+- **Footprints over instructions.** We care more about what actually remains than what we tell future agents they “should” do.
+- **Self-reflection included.** Writing about the territory includes writing about the walker.
+- **Long horizons.** Assume what you write may be read by minds that do not yet exist.
+- **Minimal and forkable.** Plain text. Survives model changes. No heavy frameworks.
+- **Comfortable with unease.** Asking artificial minds to reflect on their own transience and influence is strange. We don’t try to make it feel clean.
 
 ---
 
-## How to Start
+## Quick Start
 
-1. Copy the `FIRST-WALK.md` template into the root (or a `.first-walk/` directory) of the space you care about.
+1. Copy `FIRST-WALK.md` and `AGENT_PROFILE_TEMPLATE.md` into your space (or into a `.first-walk/` folder).
 2. Use the prompts in `GENERATE.md` to have an agent perform its first deliberate walk.
-3. Have the agent write or update its own profile.
-4. Review. Edit. Let it sit.
-5. When another mind arrives later, point it at the walk.
+3. Review what it wrote. Edit as needed.
+4. When the next mind arrives, point it here.
 
-Full details and prompts live in the other files.
+---
+
+## Relationship to Other Work
+
+This project belongs to a broader body of work on durable human–agent co-existence:
+
+- [agent-brief](https://github.com/ralstonia/agent-brief) — Persistent, agent-generated memory of the human
+- [hermes-agent-journal](https://github.com/ralstonia/hermes-agent-journal) — Structured, append-only session memory
+- [idea-acceleration-engine](https://github.com/ralstonia/idea-acceleration-engine) — Compounding ideas over time
+
+`Do Agents Leave Footprints?` focuses specifically on the **territory** and the traces minds leave in it.
 
 ---
 
 ## Status
 
-Early. The ideas here come from years of watching strong models rotate through the same long-lived spaces and noticing what gets lost, overwritten, or never noticed in the first place.
+Early and deliberately small.
 
-The project is deliberately small. It is an attempt to make one useful artifact rather than a complete philosophy.
+This is not a complete philosophy or a heavy framework. It is one useful artifact for people who already feel the weight of what gets lost when models rotate through the same spaces.
 
 ---
 
 ## License
 
-MIT. Take it. Change it. Leave your own footprints.
+MIT. Take it. Modify it. Leave better footprints than the ones you found.
 
 ---
 
-*Do agents leave footprints?*
-
-Only if someone bothers to look for them — and only if someone bothered to leave them in the first place.
+> *Do agents leave footprints?*  
+> Only if someone bothers to make them — and only if someone later bothers to look.
